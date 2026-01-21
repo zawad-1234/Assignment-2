@@ -91,7 +91,7 @@ header{
     #hero-container{
         text-align: center;
          height: 100vh;
-         background: url(/B13-A02-TechWave/assets/hero-bg.png); background-repeat: no-repeat;
+         background: url(./B13-A02-TechWave/assets/hero-bg.png); background-repeat: no-repeat;
          background-position: center;
          background-size: 100%;
          /* width: 100%; */
@@ -174,7 +174,7 @@ header{
 
 
  #im-content  #hero-image img {
-    background:  url(/B13-A02-TechWave/assets/hero-circle.png);
+    background:  url(./B13-A02-TechWave/assets/hero-circle.png);
     background-position:  center top;
     background-size: cover;
      margin-top: 140px;
@@ -457,7 +457,7 @@ header{
 /* footer design */
 
 footer{
-    background: url(/B13-A02-TechWave/assets/footer-bg.png);
+    background: url(./B13-A02-TechWave/assets/footer-bg.png);
     height: 412px;
     background-repeat: no-repeat;
     background-size: cover;
@@ -486,7 +486,7 @@ footer div span{
    
 }
 
-/* responsive design */
+
 
 
 
